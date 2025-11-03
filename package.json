@@ -1,0 +1,16 @@
+{
+  "name": "ecolight-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "EcoLight homepage mock-up with SCSS",
+  "scripts": {
+    "build": "sass styles.scss styles.css --no-source-map",
+    "watch": "sass --watch styles.scss styles.css --no-source-map"
+  },
+  "devDependencies": {
+    "sass": "^1.80.5"
+  },
+  "dependencies": {
+    "ecolight-site": "file:"
+  }
+}

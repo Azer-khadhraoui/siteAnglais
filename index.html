@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="EcoLight NGO – Using IoT and AI to optimize home energy consumption and promote sustainable power." />
+  <title>EcoLight – Smarter Energy, Brighter Future</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Poppins:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="EcoLight home">
+        <img src="./logo.png" alt="EcoLight logo" class="logo" />
+        <span class="brand-name">EcoLight</span>
+      </a>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <nav id="primary-nav" class="nav" aria-label="Primary">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#work">Our Work</a></li>
+          <li><a href="#involved">Get Involved</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="home" class="hero" role="banner" aria-label="EcoLight hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <h1>Smarter Energy, Brighter Future</h1>
+        <p class="tagline">Using IoT sensors and AI to cut waste, lower bills, and accelerate renewable adoption.</p>
+        <div class="cta-row">
+          <a href="#involved" class="btn btn-primary">Donate</a>
+          <a href="#involved" class="btn btn-outline">Volunteer</a>
+          <a href="#contact" class="btn btn-ghost">Contact Us</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Intro / Mission -->
+    <section id="about" class="section section-about">
+      <div class="container two-col">
+        <div class="col text">
+          <h2>About EcoLight</h2>
+          <p>
+            EcoLight contributes by using IoT and AI to optimize electricity usage in real time, reduce energy waste,
+            and promote renewable energy adoption. This approach makes energy consumption more efficient, affordable,
+            and sustainable.
+          </p>
+          <ul class="bullets">
+            <li>Real-time home energy monitoring</li>
+            <li>AI-driven efficiency recommendations</li>
+            <li>Support for solar and battery integration</li>
+          </ul>
+          <div class="mini-cta">
+            <a href="#work" class="link">See how it works →</a>
+          </div>
+        </div>
+        <div class="col media">
+          <img src="./flyer.png" alt="Illustration of smart home energy usage" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Services / Activities -->
+    <section id="work" class="section section-cards">
+      <div class="container">
+        <h2>What We Do</h2>
+        <p class="section-intro">We combine sensors, data, and community action to make clean energy practical for everyone.</p>
+        <div class="cards">
+          <article class="card">
+            <div class="icon" aria-hidden="true">
+              <!-- power sensor icon -->
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 2v8l4-2-4 8v-6l-4 2 4-10z" fill="currentColor"/>
+              </svg>
+            </div>
+            <h3>Real-time Monitoring</h3>
+            <p>Low-cost IoT power sensors track household usage room by room to reveal where energy is wasted.</p>
+          </article>
+
+          <article class="card">
+            <div class="icon" aria-hidden="true">
+              <!-- AI chip icon -->
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="7" y="7" width="10" height="10" rx="2" stroke="currentColor" stroke-width="2"/>
+                <path d="M12 2v3M12 19v3M2 12h3M19 12h3M6 6l2 2M16 16l2 2M6 18l2-2M16 8l2-2" stroke="currentColor" stroke-width="2"/>
+              </svg>
+            </div>
+            <h3>AI Optimization</h3>
+            <p>Smart schedules and personalized tips reduce consumption automatically without sacrificing comfort.</p>
+          </article>
+
+          <article class="card">
+            <div class="icon" aria-hidden="true">
+              <!-- renewable icon -->
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 2a7 7 0 110 14 7 7 0 010-14z" stroke="currentColor" stroke-width="2"/>
+                <path d="M12 9l3 5H9l3-5z" fill="currentColor"/>
+                <path d="M6 20h12" stroke="currentColor" stroke-width="2"/>
+              </svg>
+            </div>
+            <h3>Renewable Integration</h3>
+            <p>Plan for solar and battery storage and route power use to the greenest, cheapest source available.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Get involved -->
+    <section id="involved" class="section section-involved">
+      <div class="container two-col">
+        <div class="col text">
+          <h2>Get Involved</h2>
+          <p>Join our community of volunteers, donors, and partners helping families save energy every day.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#" aria-label="Donate to EcoLight (mock link)">Donate</a>
+            <a class="btn btn-outline" href="#" aria-label="Volunteer with EcoLight (mock link)">Volunteer</a>
+          </div>
+        </div>
+        <div class="col media">
+          <img src="./billl.png" alt="Family using energy efficiently at home" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / Footer CTA -->
+    <section id="contact" class="section section-contact">
+      <div class="container contact-box">
+        <h2>Contact Us</h2>
+        <p>
+          Email: <a href="mailto:hello@ecolight.org" class="contact-link">hello@ecolight.tn</a>
+          • Phone: <a href="tel:+21620828504" class="contact-link">+21620828504</a>
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#" aria-label="Send us a message (mock link)">Send a Message</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="./logo.png" alt="EcoLight logo small" class="logo small" />
+        <span>EcoLight</span>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="#about">About</a>
+        <a href="#work">Our Work</a>
+        <a href="#involved">Get Involved</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <p class="copyright">© <span id="year"></span> EcoLight. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile nav toggle
+    const navToggle = document.querySelector('.nav-toggle');
+    const nav = document.getElementById('primary-nav');
+    navToggle?.addEventListener('click', () => {
+      const expanded = navToggle.getAttribute('aria-expanded') === 'true';
+      navToggle.setAttribute('aria-expanded', String(!expanded));
+      nav?.classList.toggle('open');
+    });
+    // Set current year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
